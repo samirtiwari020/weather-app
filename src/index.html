@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="./output.css">
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+
+<body
+  class="  bg-[url(images/bg-img.jpeg)] bg-cover bg-center bg-no-repeat flex items-center justify-center min-h-screen z-2 ">
+
+  <div class="absolute inset-0 bg-black/50 z-0"></div>
+  <div id="main"
+    class=" bg-gradient-to-b from-gray-300 to-gray-800 rounded-2xl  w-full max-w-md justify-center text-center  space-y-6 px-4 mx-4 shadow-lg z-10 text-white">
+    <!-- search bar -->
+    <div
+      class="text-gray-700 border border-gray-600 p-2 rounded-3xl m-5 flex items-center hover:shadow-2xl hover:shadow-gray-600 hover:m-4">
+      <input id="searchbar" type="text" placeholder="Enter city name"
+        class="bg-transparent bg-none placeholder-gray-600 w-full outline-none text-gray-900">
+      <button id="search"><img src="images/search.png"
+          class="h-5 w-5 hover:shadow-2xl hover:h-6 hover:w-6 outline-none"></button>
+
+    </div>
+
+    <!-- location and date -->
+    <div class="text-center">
+      <h1 id="location" class="text-3xl font-bold ">Allahabad</h1>
+      <p id="date" class="text-sm">Monday, June 23</p>
+
+    </div>
+
+    <!--  temp and weather icon -->
+    <div class=" flex justify-center  items-center space-x-4">
+      <img id="weather-icon" src="images/sun.png" class="h-12 w-12">
+      <div>
+        <h2 id="temp" class="text-4xl font-semibold">31°C</h2>
+        <p id="weather" class="text-lg text-gray-300">Sunny</p>
+      </div>
+
+
+    </div>
+
+    <!-- additional info -->
+    <div class=" grid grid-cols-3 gap-2 text-center text-sm  pb-10">
+      <div
+        class="flex justify-center  items-center  border-2 border-gray-500 rounded-2xl p-3 m-1 hover:shadow-2xl hover:m-0.5">
+        <img class="h-10 w-10 hover:h-11" src="images/weather.png" alt="">
+        <div>
+          <p class="font-bold text-gray-200">Humidity</p>
+          <p id="humidity-percent" class="font-semibold text-gray-400">78%</p>
+        </div>
+      </div>
+      <div
+        class="flex justify-center  items-center   border-2 border-gray-500 rounded-2xl p-3 m-1 hover:shadow-2xl hover:m-0.5">
+        <img class="h-10 w-10  hover:h-11" src="images/wind.png" alt="">
+        <div>
+          <p class="font-bold text-gray-200">Wind speed</p>
+
+          <p id="wind-speed" class="font-semibold text-gray-400">5km/h</p>
+        </div>
+      </div>
+      <div
+        class="flex justify-center  items-center   border-2 border-gray-500 rounded-2xl p-y-3 m-1  hover:shadow-2xl hover:m-0.5 ">
+        <img class="h-10 w-10  hover:h-11" src="images/feels-like.png" alt="">
+        <div>
+          <p class="font-bold text-gray-200">Feels like</p>
+
+          <p id="feel" class="font-semibold text-gray-400">34°C</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
